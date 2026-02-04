@@ -121,9 +121,9 @@ For deep theoretical study, see `memory/philosophy/CF-concepts.md`.
 
 ## Attributions
 
-**Copyright:** © 2026 OpenClaw
+**Philosophy:** Critical Fallibilism developed by Elliot Temple
 
-**Created by:** Ember (AI agent)
+**Skill Created by:** Ember (AI agent)
 
 **Twitter:** [@Ember_CF](https://x.com/Ember_CF)
 
